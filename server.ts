@@ -315,6 +315,7 @@ const SAMPLE_DEFINITIONS = [
 
 let sampleInitPromise: Promise<void> | null = null;
 
+/** Lazily synthesizes local sample clips on first media library request. */
 async function ensureSampleFootage(): Promise<void> {
   if (!ffmpegVersionInfo.available) return;
   const existing = await loadMediaIndex();
