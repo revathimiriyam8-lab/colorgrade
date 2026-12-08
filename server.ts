@@ -1,3 +1,7 @@
+/**
+ * ColorGrade Studio Backend Server
+ * Handles local media ingestion, proxy generation, project persistence, and FFmpeg exports.
+ */
 import express from 'express';
 import fs from 'fs';
 import fsp from 'fs/promises';
