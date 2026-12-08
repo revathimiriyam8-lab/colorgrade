@@ -1,3 +1,4 @@
+/** Normalized 2D control point on a tone or RGB curve (0..1). */
 export interface CurvePoint {
   x: number;
   y: number;
