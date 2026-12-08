@@ -59,6 +59,7 @@ let ffmpegVersionInfo: { available: boolean; version: string } = {
   version: 'Checking...',
 };
 
+/** Validates that an asset or project identifier matches safe path characters. */
 function ensureSafeId(id: string): string {
   if (!SAFE_ID_REGEX.test(id)) {
     throw new Error('Invalid identifier');
