@@ -712,6 +712,7 @@ async function startServer() {
   });
 
   // Media Library: Delete media asset
+  // Delete a media asset and its generated proxy/thumbnail files
   app.delete('/api/media/:id', async (req, res) => {
     try {
       const id = ensureSafeId(req.params.id);
