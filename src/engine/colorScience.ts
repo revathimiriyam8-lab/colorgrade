@@ -21,6 +21,7 @@ export function createDefaultWheel(): ColorWheelValue {
   return { x: 0, y: 0, luma: 0 };
 }
 
+/** Creates a neutral identity curve from (0,0) to (1,1). */
 export function createDefaultCurve(): CurvePoint[] {
   return [
     { x: 0, y: 0 },
