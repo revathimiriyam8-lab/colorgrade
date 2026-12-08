@@ -540,6 +540,7 @@ async function startServer() {
   });
 
   // Health & FFmpeg capability status
+  // Health check & FFmpeg availability endpoint
   app.get('/api/health', (_req, res) => {
     res.json({
       ok: true,
