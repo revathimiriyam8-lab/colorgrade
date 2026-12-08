@@ -36,5 +36,8 @@
     "tsx": "^4.21.0",
     "typescript": "^7.0.2"
   },
-  "description": "Professional video color correction and grading studio with WebGL real-time preview, live scopes, 3D LUTs, multi-clip timeline, and FFmpeg rendering."
+  "description": "Professional video color correction and grading studio with WebGL real-time preview, live scopes, 3D LUTs, multi-clip timeline, and FFmpeg rendering.",
+  "engines": {
+    "node": ">=20.0.0"
+  }
 }
