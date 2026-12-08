@@ -58,6 +58,7 @@ export interface GradeEffects {
   grainSize: number;
 }
 
+/** Complete non-destructive color grading pipeline state for a clip. */
 export interface ColorGrade {
   primary: PrimaryCorrection;
   wheels: ColorWheels;
