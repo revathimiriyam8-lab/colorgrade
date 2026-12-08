@@ -38,6 +38,7 @@
   }
 }
 
+/* Custom precision range slider for grading controls */
 input[type="range"].studio-slider {
   -webkit-appearance: none;
   appearance: none;
