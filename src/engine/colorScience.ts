@@ -111,6 +111,7 @@ function isCurveIdentity(pts: CurvePoint[]): boolean {
   );
 }
 
+/** Returns true if any primary, wheel, curve, HSL, effect, or LUT parameter is non-default. */
 export function isGradeModified(grade: ColorGrade): boolean {
   const p = grade.primary;
   if (
