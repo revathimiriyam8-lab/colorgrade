@@ -1255,6 +1255,7 @@ async function startServer() {
   });
 }
 
+/** Strips internal process handles before returning export job status to clients. */
 function serializeJob(job: InternalExportJob): ExportJob {
   return {
     id: job.id,
