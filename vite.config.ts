@@ -26,6 +26,7 @@ export default defineConfig(() => {
         },
       },
     ],
+    // Path alias and HMR configuration
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
