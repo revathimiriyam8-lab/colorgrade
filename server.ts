@@ -891,6 +891,7 @@ async function startServer() {
   });
 
   // FFmpeg Rendering & Export
+  // Queue a new FFmpeg render job for the active timeline or selected clip
   app.post('/api/export', async (req, res) => {
     try {
       if (!ffmpegVersionInfo.available) {
