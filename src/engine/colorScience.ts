@@ -5,6 +5,7 @@ import type {
   ImportedLut,
 } from '../types/studio.ts';
 
+/** Eight-band hue wheel definitions for secondary HSL adjustments. */
 export const HUE_BAND_LABELS = [
   { name: 'Red', hue: 0, color: '#E05252' },
   { name: 'Orange', hue: 45, color: '#E08A3C' },
