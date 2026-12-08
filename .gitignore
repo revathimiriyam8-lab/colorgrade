@@ -3,3 +3,8 @@ node_modules
 dist
 workspace_data
 .env
+
+# Local environment & OS artifacts
+.env.local
+.DS_Store
+*.log
