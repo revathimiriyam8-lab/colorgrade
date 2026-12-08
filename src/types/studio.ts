@@ -113,6 +113,7 @@ export interface TimelineClip {
   gradeEnabled: boolean;
 }
 
+/** Serializable ColorGrade studio project document. */
 export interface ProjectData {
   id: string;
   name: string;
