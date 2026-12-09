@@ -473,6 +473,7 @@ export const VideoPreview: React.FC<VideoPreviewProps> = ({
         )}
       </div>
 
+      {/* Playback transport & SMPTE timecode scrubber */}
       {/* Transport & Scrubber Bar */}
       <div className="px-4 py-2.5 border-t border-[#26262B] bg-[#19191D] space-y-2">
         {/* Local Clip Scrubber */}
