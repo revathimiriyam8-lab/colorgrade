@@ -471,6 +471,7 @@ export default function App() {
     }
   }, [clips, selectedClipId]);
 
+  // Step playback head by single-frame increments
   const handleStepFrame = useCallback(
     (delta: number) => {
       if (!selectedClip || !selectedMedia) return;
