@@ -157,6 +157,7 @@ export default function App() {
     };
   }, []);
 
+  // Snapshot current studio state into a serializable ProjectData object
   const buildCurrentProject = useCallback((): ProjectData => {
     const mediaBins: Record<string, MediaAsset['bin']> = {};
     for (const item of media) mediaBins[item.id] = item.bin;
