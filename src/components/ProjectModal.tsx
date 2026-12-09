@@ -1,3 +1,4 @@
+/** Modal for saving, loading, renaming, importing, and exporting JSON project files. */
 import React, { useEffect, useRef, useState } from 'react';
 import {
   X,
