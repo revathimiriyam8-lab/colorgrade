@@ -19,6 +19,7 @@ export function formatShortDuration(seconds: number): string {
   return `${String(mins).padStart(2, '0')}:${secs.toFixed(1).padStart(4, '0')}`;
 }
 
+/** Formats a byte count into a human-readable B/KB/MB/GB string. */
 export function formatFileSize(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return '0 B';
   if (bytes < 1024) return `${bytes} B`;
