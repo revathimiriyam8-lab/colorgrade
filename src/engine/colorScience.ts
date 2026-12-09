@@ -594,6 +594,7 @@ export function evaluateColorPixel(
   return [clamp01(r), clamp01(g), clamp01(b)];
 }
 
+/** Bakes a ColorGrade into a 2D-packed 3D LUT RGBA byte buffer for WebGL sampling. */
 export function bakeGradeTo3DLutTexture(
   grade: ColorGrade,
   size = 17
