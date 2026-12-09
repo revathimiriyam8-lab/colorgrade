@@ -1,3 +1,4 @@
+/** Interactive Master, Red, Green, and Blue spline curve editor. */
 import React, { useMemo, useRef, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import type { CurvePoint, RgbCurves } from '../types/studio.ts';
