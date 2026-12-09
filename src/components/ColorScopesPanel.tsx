@@ -95,6 +95,7 @@ export const ColorScopesPanel: React.FC<ColorScopesPanelProps> = ({
         </button>
       </div>
 
+      {/* Render active scope or 2x2 quad layout */}
       {/* Scope Canvas Area */}
       <div className="flex-1 min-h-0 p-2.5 bg-[#0E0E11] flex flex-col justify-center">
         {!frameData ? (
