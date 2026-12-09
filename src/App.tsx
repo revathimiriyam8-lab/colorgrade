@@ -1,3 +1,4 @@
+/** Root ColorGrade Studio application orchestrating media, timeline, WebGL preview, and exports. */
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Undo2, Redo2, FolderKanban, Save, Check } from 'lucide-react';
 import type {
