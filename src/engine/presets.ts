@@ -1,3 +1,4 @@
+/** Built-in cinematic, warm, cool, and monochrome grading presets. */
 import type { GradePreset } from '../types/studio.ts';
 import { createDefaultGrade } from './colorScience.ts';
 
