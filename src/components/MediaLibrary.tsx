@@ -245,6 +245,7 @@ export const MediaLibrary: React.FC<MediaLibraryProps> = ({
                           onClick={() =>
                             setInspectedId(inspectedId === asset.id ? null : asset.id)
                           }
+                          /* Toggle technical metadata drawer */
                           title="Inspect file metadata"
                           className={`p-1 rounded transition-colors ${
                             inspectedId === asset.id
