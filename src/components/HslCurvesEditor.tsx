@@ -46,6 +46,7 @@ const MODES: Array<{
   },
 ];
 
+/** Interactive HSL secondary adjustment bars component. */
 export const HslCurvesEditor: React.FC<HslCurvesEditorProps> = ({
   hsl,
   onChange,
