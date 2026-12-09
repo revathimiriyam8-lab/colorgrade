@@ -30,6 +30,7 @@ interface ProjectModalProps {
   onImportJson: (project: ProjectData) => void;
 }
 
+/** Project management dialog component. */
 export const ProjectModal: React.FC<ProjectModalProps> = ({
   open,
   currentProject,
