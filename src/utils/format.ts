@@ -1,3 +1,4 @@
+/** Formatting helpers for SMPTE timecodes, durations, file sizes, and bitrates. */
 export function formatTimecode(seconds: number, fps = 24): string {
   const safeSec = Math.max(0, Number.isFinite(seconds) ? seconds : 0);
   const safeFps = Math.max(1, Math.round(fps || 24));
