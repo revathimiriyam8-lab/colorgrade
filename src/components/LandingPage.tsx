@@ -125,6 +125,7 @@ const CAPABILITIES: Array<{
   },
 ];
 
+/** Landing page component showcasing ColorGrade capabilities and preset previews. */
 export const LandingPage: React.FC<LandingPageProps> = ({
   onNavigate,
   onImportVideo,
