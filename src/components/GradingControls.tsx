@@ -1,3 +1,4 @@
+/** Inspector panel for Primary, Wheels, Curves, HSL, Effects, LUTs, and Presets. */
 import React, { useRef, useState } from 'react';
 import {
   RotateCcw,
