@@ -377,6 +377,7 @@ export const GradingControls: React.FC<GradingControlsProps> = ({
                 onCommit={() => onCommit()}
               />
               <SliderRow
+                /* Black point tonal floor */
                 label="Blacks"
                 value={grade.primary.blacks}
                 min={-100}
