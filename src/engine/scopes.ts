@@ -1,3 +1,4 @@
+/** Real-time video scope analyzers and 2D canvas renderers. */
 export interface ScopeStats {
   avgLumaIre: number;
   shadowClipPct: number;
