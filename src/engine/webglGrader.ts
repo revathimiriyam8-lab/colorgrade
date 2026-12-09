@@ -112,6 +112,7 @@ void main() {
 /** 3D LUT resolution used for interactive real-time WebGL preview. */
 export const PREVIEW_LUT_SIZE = 17;
 
+/** Manages WebGL shader compilation, 3D LUT texture uploads, and split-screen rendering. */
 export class WebGLGrader {
   private canvas: HTMLCanvasElement;
   private gl: WebGLRenderingContext | null = null;
