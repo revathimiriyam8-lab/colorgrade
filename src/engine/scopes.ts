@@ -69,6 +69,7 @@ function drawGraticule(
   }
 }
 
+/** Renders overlaid RGB + luma histograms onto the target canvas. */
 export function drawHistogram(canvas: HTMLCanvasElement, imageData: ImageData): void {
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
