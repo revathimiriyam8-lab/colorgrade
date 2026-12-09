@@ -528,6 +528,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
             <div className="grid grid-cols-3 border-t border-[#24242A] pt-4 text-xs font-mono tabular-nums">
               <div>
+                {/* Primary grade telemetry readout */}
                 <p className="text-[11px] text-[#787873]">Contrast</p>
                 <p className="text-[#EDEDEA] mt-0.5">
                   {activePreset.grade.primary.contrast > 0
