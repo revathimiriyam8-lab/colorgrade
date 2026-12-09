@@ -1,3 +1,4 @@
+/** WebGL-accelerated video viewport with transport controls, comparison modes, and frame stepping. */
 import React, { useEffect, useRef, useState } from 'react';
 import {
   Play,
