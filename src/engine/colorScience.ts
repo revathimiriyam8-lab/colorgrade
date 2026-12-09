@@ -403,6 +403,7 @@ export function sampleImportedLut(
   return out;
 }
 
+/** Precompiled lookup tables and tint vectors for fast per-pixel evaluation. */
 export interface CompiledGrade {
   grade: ColorGrade;
   curveMaster: Float32Array;
