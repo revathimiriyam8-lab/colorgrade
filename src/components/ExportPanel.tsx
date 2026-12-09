@@ -248,6 +248,7 @@ export const ExportPanel: React.FC<ExportPanelProps> = ({
                 }
                 className="w-full bg-[#111114] border border-[#2E2E35] rounded-md px-2.5 py-2 text-xs text-[#EDEDEA] focus:outline-none focus:border-[#D98A2B]"
               >
+                {/* Output resolution options */}
                 <option value="source">
                   Source ({firstMedia ? `${firstMedia.width}×${firstMedia.height}` : 'Auto'})
                 </option>
