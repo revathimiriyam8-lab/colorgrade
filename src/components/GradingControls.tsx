@@ -509,6 +509,7 @@ export const GradingControls: React.FC<GradingControlsProps> = ({
                 </button>
               </div>
               <SliderRow
+                /* Film grain intensity */
                 label="Intensity"
                 value={grade.effects.grainAmount}
                 min={0}
