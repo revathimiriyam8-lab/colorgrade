@@ -205,6 +205,7 @@ export const Timeline: React.FC<TimelineProps> = ({
             <button
               type="button"
               onClick={() => onRemoveClip(selectedLayout.clip.id)}
+              /* Remove selected clip from sequence */
               title="Remove clip from timeline"
               className="p-1.5 rounded bg-[#1E1E24] border border-[#2E2E35] text-[#A4A49F] hover:text-[#E06C6C]"
             >
