@@ -129,6 +129,7 @@ export function drawHistogram(canvas: HTMLCanvasElement, imageData: ImageData): 
   drawChannel(histY, 'rgba(235, 233, 226, 0.75)', 'rgba(235, 233, 226, 0.08)');
 }
 
+/** Renders side-by-side Red, Green, and Blue waveform parades. */
 export function drawRgbParade(canvas: HTMLCanvasElement, imageData: ImageData): void {
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
