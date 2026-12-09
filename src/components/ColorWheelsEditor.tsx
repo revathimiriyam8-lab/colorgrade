@@ -139,6 +139,7 @@ const SingleColorWheel: React.FC<SingleWheelProps> = ({
         <div className="absolute inset-y-0 left-1/2 w-px bg-white/15 pointer-events-none" />
         <div className="absolute inset-[24%] rounded-full border border-white/10 pointer-events-none" />
 
+        {/* Chromaticity offset vector indicator */}
         {/* Vector Line from Center */}
         {(Math.abs(value.x) > 0.01 || Math.abs(value.y) > 0.01) && (
           <svg
