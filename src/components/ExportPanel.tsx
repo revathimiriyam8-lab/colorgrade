@@ -358,6 +358,7 @@ export const ExportPanel: React.FC<ExportPanelProps> = ({
       <section className="bg-[#151518] flex flex-col overflow-hidden">
         <div className="flex items-center justify-between px-4 py-3 border-b border-[#26262B] bg-[#19191D]">
           <div>
+            {/* Active and completed render jobs */}
             <h2 className="text-sm font-semibold text-[#EDEDEA]">Render Queue</h2>
             <p className="text-xs text-[#8E8E89] mt-0.5">
               {ffmpegInfo.available ? ffmpegInfo.version : 'FFmpeg offline'}
