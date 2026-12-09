@@ -634,7 +634,8 @@ export const GradingControls: React.FC<GradingControlsProps> = ({
 
         {activeTab === 'presets' && (
           <div className="space-y-4">
-            <form onSubmit={handleSavePresetSubmit} className="flex items-center gap-2">
+            <form /* Save current grade as a custom preset */
+              onSubmit={handleSavePresetSubmit} className="flex items-center gap-2">
               <input
                 type="text"
                 value={newPresetName}
