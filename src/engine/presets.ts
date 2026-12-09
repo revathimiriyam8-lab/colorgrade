@@ -146,6 +146,7 @@ export const BUILTIN_PRESETS: GradePreset[] = [
     }
   ),
   makePreset(
+    // Cool dusk look
     'midnight-blue-hour',
     'Blue Hour Twilight',
     'Cool',
