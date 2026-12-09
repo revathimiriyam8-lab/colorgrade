@@ -322,6 +322,7 @@ export default function App() {
     }
   };
 
+  // Request server-side H.264 proxy transcoding for non-browser-playable media
   const handleGenerateProxy = async (mediaId: string) => {
     const res = await fetch(`/api/media/${mediaId}/proxy`, { method: 'POST' });
     const data = (await res.json()) as { media?: MediaAsset; error?: string };
