@@ -33,6 +33,7 @@ interface MediaLibraryProps {
   fileInputRef: React.RefObject<HTMLInputElement | null>;
 }
 
+/** Media Pool component for managing imported and sample video assets. */
 export const MediaLibrary: React.FC<MediaLibraryProps> = ({
   media,
   loading,
