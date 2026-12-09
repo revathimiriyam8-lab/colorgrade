@@ -205,6 +205,7 @@ export function drawRgbParade(canvas: HTMLCanvasElement, imageData: ImageData): 
   ctx.fillText('B', Math.round(w - 14), 14);
 }
 
+/** Renders a luma waveform trace across horizontal frame columns. */
 export function drawWaveform(canvas: HTMLCanvasElement, imageData: ImageData): void {
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
