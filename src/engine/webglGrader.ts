@@ -265,6 +265,7 @@ export class WebGLGrader {
     }
   }
 
+  /** Uploads the current video frame and renders the graded output to the canvas. */
   public renderFrame(
     video: HTMLVideoElement,
     grade: ColorGrade,
