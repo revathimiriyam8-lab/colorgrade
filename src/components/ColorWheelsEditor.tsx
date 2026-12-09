@@ -1,3 +1,4 @@
+/** Four-way Lift, Gamma, Gain, and Offset color wheels editor. */
 import React, { useRef } from 'react';
 import { RotateCcw } from 'lucide-react';
 import type { ColorWheelValue, ColorWheels } from '../types/studio.ts';
