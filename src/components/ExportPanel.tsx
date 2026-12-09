@@ -29,6 +29,7 @@ interface ExportPanelProps {
   ffmpegInfo: { available: boolean; version: string };
 }
 
+/** Export workspace for queuing and downloading FFmpeg-rendered deliverables. */
 export const ExportPanel: React.FC<ExportPanelProps> = ({
   projectName,
   clips,
