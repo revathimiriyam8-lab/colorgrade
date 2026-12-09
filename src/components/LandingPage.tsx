@@ -406,6 +406,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         </div>
       </section>
 
+      {/* Interactive Before / After Look Comparison Stage */}
       {/* 3. Full-Bleed Edge-to-Edge Interactive Before / After Look Inspector */}
       <section className="w-full grid grid-cols-1 lg:grid-cols-12 items-stretch border-b border-[#26262B]">
         <div
