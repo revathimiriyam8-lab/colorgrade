@@ -1,3 +1,4 @@
+/** Live video scopes panel supporting Histogram, Parade, Waveform, Vectorscope, and Quad view. */
 import React, { useEffect, useRef, useState } from 'react';
 import type { ScopeType } from '../types/studio.ts';
 import {
