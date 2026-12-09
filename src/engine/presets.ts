@@ -14,6 +14,7 @@ function makePreset(
   return { id, name, category, description, grade };
 }
 
+/** Curated collection of built-in ColorGrade presets shipped with the studio. */
 export const BUILTIN_PRESETS: GradePreset[] = [
   makePreset(
     'neutral-rec709',
