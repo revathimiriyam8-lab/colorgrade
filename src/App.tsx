@@ -781,6 +781,7 @@ export default function App() {
               </div>
 
               <div className="min-h-0">
+                {/* Right-hand Color Grading Inspector */}
                 <GradingControls
                   grade={activeGrade}
                   clipName={selectedClip?.name || 'Clip'}
