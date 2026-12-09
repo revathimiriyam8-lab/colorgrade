@@ -625,6 +625,7 @@ export default function App() {
     [clips, pushHistory]
   );
 
+  // Active clip grade or neutral fallback when timeline is empty
   const activeGrade = selectedClip ? selectedClip.grade : createDefaultGrade();
   const isHome = workspaceTab === 'home';
 
