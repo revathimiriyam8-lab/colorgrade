@@ -29,6 +29,7 @@ interface TimelineProps {
   onPasteGrade: (clipId: string) => void;
 }
 
+/** Timeline sequencer component for multi-clip color grading workflows. */
 export const Timeline: React.FC<TimelineProps> = ({
   clips,
   mediaMap,
