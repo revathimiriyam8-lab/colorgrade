@@ -1,3 +1,4 @@
+/** Multi-clip grading timeline with trimming, reordering, and grade copy/paste. */
 import React, { useMemo, useRef } from 'react';
 import {
   ChevronLeft,
