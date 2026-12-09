@@ -1,3 +1,4 @@
+/** Local Media Pool browser with import, bin filtering, proxy generation, and metadata inspection. */
 import React, { useMemo, useRef, useState } from 'react';
 import {
   Upload,
