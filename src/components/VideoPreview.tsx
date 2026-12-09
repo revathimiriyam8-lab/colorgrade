@@ -119,6 +119,7 @@ export const VideoPreview: React.FC<VideoPreviewProps> = ({
     loop,
   };
 
+  // Initialize WebGL Grader instance on mount
   // Initialize WebGL Grader once
   useEffect(() => {
     if (!canvasRef.current) return;
