@@ -269,6 +269,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
   useEffect(() => {
     if (!dragging) return;
+    // Update split-screen wipe ratio during pointer drag
     const handleMove = (e: PointerEvent) => {
       if (!stageRef.current) return;
       const rect = stageRef.current.getBoundingClientRect();
