@@ -353,6 +353,7 @@ export const VideoPreview: React.FC<VideoPreviewProps> = ({
 
           {/* Preview Resolution Selector */}
           <select
+            /* Preview downscale selector for smooth playback */
             aria-label="Preview resolution"
             value={previewResolution}
             onChange={(e) => onResolutionChange(e.target.value as PreviewResolution)}
