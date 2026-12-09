@@ -202,6 +202,7 @@ export function wheelCoordsToRgbTint(x: number, y: number): [number, number, num
   return [(hr - avg) * mag, (hg - avg) * mag, (hb - avg) * mag];
 }
 
+/** Builds a 256-entry monotone cubic Hermite lookup table from curve control points. */
 export function buildCurveTable(rawPoints: CurvePoint[]): Float32Array {
   const table = new Float32Array(256);
   const pts = [...rawPoints]
