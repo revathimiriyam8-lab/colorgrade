@@ -1,3 +1,4 @@
+/** Eight-band Hue vs Sat, Hue vs Hue, and Hue vs Luma secondary curve editor. */
 import React, { useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import type { HslCurves } from '../types/studio.ts';
