@@ -1,3 +1,4 @@
+/** FFmpeg render configuration and live export queue panel. */
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Download,
