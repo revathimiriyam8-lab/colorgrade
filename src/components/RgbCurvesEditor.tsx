@@ -202,6 +202,7 @@ export const RgbCurvesEditor: React.FC<RgbCurvesEditorProps> = ({
             </React.Fragment>
           ))}
 
+          {/* 1:1 identity baseline */
           {/* Neutral Reference Diagonal */}
           <line
             x1="0"
