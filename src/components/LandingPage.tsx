@@ -1,3 +1,4 @@
+/** Studio landing view with interactive before/after look inspector. */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Columns2, Film, Upload } from 'lucide-react';
 import type { GradePreset, WorkspaceTab } from '../types/studio.ts';
