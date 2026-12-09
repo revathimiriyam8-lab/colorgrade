@@ -131,6 +131,7 @@ export const GradingControls: React.FC<GradingControlsProps> = ({
     });
   };
 
+  // Reset a subset of primary correction sliders to neutral
   const resetPrimarySection = (keys: Array<keyof PrimaryCorrection>) => {
     const nextPrimary = { ...grade.primary };
     for (const k of keys) nextPrimary[k] = 0;
