@@ -108,6 +108,7 @@ export const RgbCurvesEditor: React.FC<RgbCurvesEditorProps> = ({
     }
   };
 
+  // Remove an interior control point while preserving curve endpoints
   const handleRemovePoint = (idx: number) => {
     if (idx === 0 || idx === activePoints.length - 1) return;
     const next = activePoints.filter((_, i) => i !== idx);
