@@ -1,3 +1,4 @@
+/** Top navigation chrome for switching studio workspaces. */
 import React from 'react';
 import type { WorkspaceTab } from '../types/studio.ts';
 
