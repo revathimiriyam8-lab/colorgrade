@@ -244,6 +244,7 @@ export const VideoPreview: React.FC<VideoPreviewProps> = ({
     };
 
     const video = videoRef.current;
+    // Re-render canvas and scopes when video frame seeks or loads
     const handleFrameReady = () => renderCurrent(true);
     video?.addEventListener('loadeddata', handleFrameReady);
     video?.addEventListener('seeked', handleFrameReady);
