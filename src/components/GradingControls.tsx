@@ -260,6 +260,7 @@ export const GradingControls: React.FC<GradingControlsProps> = ({
                 </button>
               </div>
               <SliderRow
+                /* White balance temperature control */
                 label="Temperature"
                 value={grade.primary.temperature}
                 min={-100}
