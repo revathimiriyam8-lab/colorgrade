@@ -1,3 +1,4 @@
+/** WebGL real-time 3D LUT and spatial effects video grading renderer. */
 import type { ColorGrade, CompareMode } from '../types/studio.ts';
 import { bakeGradeTo3DLutTexture } from './colorScience.ts';
 
