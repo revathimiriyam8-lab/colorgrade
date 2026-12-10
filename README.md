@@ -1,28 +1,69 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ColorGrade
 
-# ColorGrade — Video Color Correction & Grading Studio
+A video color correction and grading studio with real-time preview and media-processing workflows.
 
-Professional video color correction and grading studio with WebGL real-time preview, live scopes, 3D LUTs, multi-clip timeline, and FFmpeg rendering.
+## Overview
 
-## Run and deploy your AI Studio app
+ColorGrade provides tools for adjusting video appearance, refining color balance, managing clips, and preparing graded video output.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/06ad1c6e-12ee-4fb8-a72c-1417a6b3807c
+- Local video media import.
+- Video preview workspace.
+- Exposure and contrast controls.
+- Saturation and color temperature.
+- Highlights and shadows.
+- Color wheels.
+- Advanced grading controls.
+- Color scopes where supported.
+- LUT workflows.
+- Multi-clip timeline.
+- Rendering and export workflow.
 
-## Run Locally
+## Technology Stack
 
-**Prerequisites:**  Node.js
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- WebGL
+- Node.js and Express
+- Multer
+- FFmpeg rendering workflow
+- Motion
+- Lucide React
 
+## Installation
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
 
-### Useful Scripts
-- `npm run lint` — Run TypeScript type checking (`tsc --noEmit`)
-- `npm run build` — Build production bundle with Vite
+- Node.js 20 or later.
+- npm.
+- FFmpeg for workflows that require local FFmpeg rendering.
+
+```bash
+git clone https://github.com/revathimiriyam8-lab/colorgrade.git
+cd colorgrade
+npm install
+npm run dev
+```
+
+## Development Commands
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+## Workflow
+
+Import footage, inspect the preview, apply primary corrections, refine the grade, compare the result, configure export settings, and render the output.
+
+## Performance Notes
+
+Video decoding, high-resolution previews, WebGL effects, and rendering depend on available system resources and supported media formats.
+
+## License
+
+See the repository license for usage and distribution terms.
